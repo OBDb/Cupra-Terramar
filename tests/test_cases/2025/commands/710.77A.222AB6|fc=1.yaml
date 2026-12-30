@@ -35,3 +35,8 @@ test_cases:
   response: |-
     77A100A622AB6022A02
     77A2126000400AAAAAA
+- expected_values:
+    TERRAMAR_RANGE_V2: 600
+  response: |-
+    77A100A622AB6025802
+    77A2158000000AAAAAA
